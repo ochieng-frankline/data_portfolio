@@ -3,8 +3,6 @@ import { Card } from "./ui/card";
 import heroBg from "@/assets/hero-bg.jpg";
 
 import {
-  NotebookTabs,
-  Code2,
   Database,
   BarChart3,
   ChartColumn,
@@ -227,7 +225,7 @@ const SkillsSection = () => {
       id="skills"
       className="relative isolate overflow-hidden py-20 px-4 scroll-mt-24"
     >
-      {/* High-Resolution Background Image */}
+      {/* Original Hero Background - No Modifications */}
       <div className="absolute inset-0 -z-20">
         <img
           src={heroBg}
@@ -235,9 +233,6 @@ const SkillsSection = () => {
           className="w-full h-full object-cover object-center"
         />
       </div>
-
-      {/* Theme-Aware Background Overlay */}
-      <div className="absolute inset-0 -z-10 bg-white/50 dark:bg-[#0b1220]/60 transition-colors duration-300" />
 
       {/* Section Content */}
       <div className="container mx-auto max-w-7xl">
