@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+
 import { Card } from "./ui/card";
 import heroBg from "@/assets/hero-bg.jpg";
 
@@ -225,14 +226,22 @@ const SkillsSection = () => {
       id="skills"
       className="relative isolate overflow-hidden py-20 px-4 scroll-mt-24"
     >
-      {/* Original Hero Background - No Modifications */}
-      <div className="absolute inset-0 -z-20">
-        <img
-          src={heroBg}
-          alt=""
-          className="w-full h-full object-cover object-center"
-        />
-      </div>
+      {/* Shared Hero Background - Same as Contact Section */}
+      <div
+        className="absolute inset-0 -z-20"
+        style={{
+          backgroundImage: `url(${heroBg})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundAttachment: "fixed",
+        }}
+      />
+
+      {/* Light Mode Overlay */}
+      <div className="absolute inset-0 -z-10 bg-white/65 dark:bg-transparent transition-colors duration-300" />
+
+      {/* Dark Mode Overlay */}
+      <div className="absolute inset-0 -z-10 bg-transparent dark:bg-[#0b1220]/65 transition-colors duration-300" />
 
       {/* Section Content */}
       <div className="container mx-auto max-w-7xl">
