@@ -13,7 +13,7 @@ import {
   Send,
   Linkedin,
   Github,
-  Twitter,
+  MessageCircle,
 } from "lucide-react";
 
 import { useToast } from "@/hooks/use-toast";
@@ -60,7 +60,7 @@ const ContactSection = () => {
     {
       icon: Linkedin,
       label: "LinkedIn",
-      href: null,
+      href: "https://www.linkedin.com/in/frankline-oyoo-992189304/",
     },
     {
       icon: Github,
@@ -68,9 +68,9 @@ const ContactSection = () => {
       href: "https://github.com/ochieng-frankline",
     },
     {
-      icon: Twitter,
-      label: "Twitter",
-      href: null,
+      icon: MessageCircle,
+      label: "WhatsApp",
+      href: "https://wa.me/254757323317",
     },
   ];
 
