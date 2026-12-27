@@ -248,7 +248,7 @@ const SkillsSection = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-5 text-slate-900 dark:text-white">
-            My <span className="gradient-text">Skills</span>
+            Skills & <span className="gradient-text">Tools</span>
           </h2>
 
           <p className="text-slate-700 dark:text-slate-300 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">

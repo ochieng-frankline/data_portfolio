@@ -141,9 +141,11 @@ const Certifications = () => {
           </h2>
 
           <p className="text-slate-700 dark:text-slate-300 text-base md:text-lg leading-relaxed">
-            My academic qualification, professional certifications, and
-            technical training across Computer Science, Data Analytics, Python,
-            Data Science, Machine Learning, and Artificial Intelligence.
+            My academic background, professional certifications, and specialised
+            technical training in Data Analytics, Data Science, Machine
+            Learning, Python Programming, and Artificial Intelligence,
+            complemented by practical experience in data analysis, predictive
+            modelling, and software development.
           </p>
 
           <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-cyan-400 mx-auto rounded-full mt-6" />
