@@ -21,7 +21,7 @@ import heroBg from "@/assets/hero-bg.jpg";
 // Portfolio projects and their analytical tools
 const projects = [
   {
-    title: "E-commerce Sales Performance & Customer Behaviour Analysis",
+    title: "E-commerce Sales Performance and Customer Behaviour Analysis",
     description:
       "Analyzed e-commerce sales data using Excel, MySQL, and Power BI to examine revenue trends, product performance, customer behaviour, marketing channels, and refunds.",
     highlights: [
@@ -35,7 +35,7 @@ const projects = [
     icon: BarChart3,
   },
   {
-    title: "Sales & Demand Forecasting Model",
+    title: "Sales and Demand Forecasting Model",
     description:
       "Developed a sales forecasting model using historical sales data, trend analysis, seasonality, and time-based features to evaluate future sales patterns.",
     highlights: [
@@ -75,7 +75,7 @@ const projects = [
     icon: BarChart3,
   },
   {
-    title: "Support Ticket Classification & Prioritization",
+    title: "Support Ticket Classification and Prioritization",
     description:
       "Built a machine learning model to classify customer support tickets and predict their priority using natural language processing techniques.",
     highlights: [

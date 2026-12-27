@@ -2,7 +2,6 @@ import { useState, useEffect } from "react";
 import { Button } from "./ui/button";
 import { ChevronDown, Mail, FileText } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
-import resumePdf from "@/assets/Frankline_Data_Analyst_CV.pdf";
 
 const HeroSection = () => {
   const [typedText, setTypedText] = useState("");
@@ -35,16 +34,6 @@ const HeroSection = () => {
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
     }
-  };
-
-  const downloadResume = () => {
-    const link = document.createElement("a");
-    link.href = resumePdf;
-    link.download = "Frankline_Data_Analyst_CV.pdf";
-
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
   };
 
   return (
@@ -98,7 +87,7 @@ const HeroSection = () => {
           <Button
             variant="glass"
             size="lg"
-            onClick={downloadResume}
+            type="button"
             className="text-sm px-8"
           >
             <FileText className="mr-2" size={16} />

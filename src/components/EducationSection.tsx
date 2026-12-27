@@ -7,14 +7,14 @@ const EducationSection = () => {
   const education = [
     {
       year: "2022",
-      title: "BSc. Computer Science",
+      title: "BSc. Environment and Natural Resources Management",
       institution: "Masinde Muliro University",
       description:
-        "Developed a strong foundation in computer science, programming, computational thinking, algorithms, and problem-solving. Acquired technical and analytical skills applicable to data analysis, software development, and machine learning.",
+        "Developed knowledge in environmental management, natural resource conservation, research, data collection, analysis, and problem-solving. Strengthened analytical, critical-thinking, and decision-making skills through academic research and environmental studies.",
       color: "from-primary to-accent",
     },
     {
-      year: "2023",
+      year: "2026",
       title: "Data Science and Machine Learning",
       institution: "African Leadership Experience (ALX Africa)",
       description:

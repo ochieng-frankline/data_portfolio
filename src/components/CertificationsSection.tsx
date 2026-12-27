@@ -15,6 +15,7 @@ import certMachineLearning from "@/assets/MACHINE LEARNING CERT.png";
 import certDataScience from "@/assets/DATA SCIENCE CERT.png";
 import certAISafari from "@/assets/AI SAFARI CERT.jpg";
 import computerScienceDegree from "@/assets/CT_.jpg";
+import softWareEngineeringCert from "@/assets/SE_CERT.jpg";
 
 const certifications = [
   {
@@ -91,17 +92,18 @@ const certifications = [
     ],
   },
   {
-    title: "Bachelor of Science in Computer Science",
-    issuer: "Masinde Muliro University of Science and Technology",
-    yearOfAward: "2022",
-    category: "UNIVERSITY DEGREE",
-    image: computerScienceDegree,
+    title: "Software Development",
+    issuer: "Power Learn Project Academy",
+    yearOfAward: "2024",
+    category: "SOFTWARE DEVELOPMENT",
+    image: softWareEngineeringCert,
     description:
-      "Completed a Bachelor of Science degree in Computer Science, graduating with Second Class Honours (Upper Division).",
+      "Successfully completed a 16-week Software Development programme covering Python, Web Technologies, Database Management, Dart with Flutter, and Soft Skills, with specialisation in Web Development and Python Development.",
     details: [
-      "Computer Science",
-      "Second Class Honours (Upper Division)",
-      "University undergraduate qualification",
+      "Python Development",
+      "Web Development",
+      "Database Management",
+      "Dart with Flutter",
     ],
   },
 ];
@@ -131,11 +133,11 @@ const Certifications = () => {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-blue-400/30 bg-blue-100/80 dark:bg-slate-700/60 text-blue-700 dark:text-blue-300 text-sm font-medium mb-5">
             <Award size={16} />
-            Academic & Professional Development
+            Academic and Professional Development
           </div>
 
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-5 text-slate-900 dark:text-white">
-            Certifications & <span className="gradient-text">Training</span>
+            Certifications and <span className="gradient-text">Training</span>
           </h2>
 
           <p className="text-slate-700 dark:text-slate-300 text-base md:text-lg leading-relaxed">

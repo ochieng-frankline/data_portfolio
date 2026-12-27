@@ -39,12 +39,13 @@ const Footer = () => {
   }, []);
 
   return (
-    <footer className="bg-background-tertiary border-t border-white/10 ">
+    <footer className="bg-background-tertiary border-t border-white/10">
       <div className="container mx-auto px-4 py-12">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
             <h3 className="text-2xl font-bold gradient-text mb-4">Frankline</h3>
+
             <p className="text-muted-foreground leading-relaxed mb-4">
               Data Science and Analytics professional focused on transforming
               complex data into actionable insights through data analysis,
@@ -57,6 +58,7 @@ const Footer = () => {
           {/* Quick Links */}
           <div>
             <h4 className="font-semibold mb-4 text-lg">Quick Links</h4>
+
             <div className="grid grid-cols-2 gap-2">
               {quickLinks.map((link, index) => (
                 <Button
@@ -75,10 +77,12 @@ const Footer = () => {
           {/* Contact Info */}
           <div>
             <h4 className="font-semibold mb-4 text-lg">Get In Touch</h4>
+
             <div className="space-y-2 text-sm text-muted-foreground">
-              <p> oyoofrankline30@gmail.com</p>
+              <p>oyoofrankline30@gmail.com</p>
               <p>+254 757 323 317</p>
               <p>Nairobi, Kenya</p>
+
               <p className="mt-4">
                 Available for freelance projects and full-time opportunities.
               </p>
@@ -86,6 +90,7 @@ const Footer = () => {
           </div>
         </div>
 
+        {/* Bottom Footer */}
         <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/10">
           <p className="text-sm text-muted-foreground mb-4 md:mb-0">
             © {currentYear} Frankline. All rights reserved.
