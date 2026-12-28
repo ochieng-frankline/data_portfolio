@@ -31,7 +31,7 @@ const projects = [
     ],
     technologies: ["Excel", "MySQL", "Power BI", "Data Analysis"],
     github:
-      "https://github.com/Oyoo-Frankline/ecommerce-sales-performance-customer-behaviour-analysis",
+      "https://github.com/ochieng-frankline/ecommerce-sales-performance-customer-behaviour-analysis",
     icon: BarChart3,
   },
   {
