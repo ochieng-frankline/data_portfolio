@@ -5,14 +5,14 @@ const EducationSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
 
   const education = [
-    {
-      year: "2022",
-      title: "BSc. Environment and Natural Resources Management",
-      institution: "Masinde Muliro University",
-      description:
-        "Developed knowledge in environmental management, natural resource conservation, research, data collection, analysis, and problem-solving. Strengthened analytical, critical-thinking, and decision-making skills through academic research and environmental studies.",
-      color: "from-primary to-accent",
-    },
+    // {
+    //   year: "2022",
+    //   title: "BSc. Environment and Natural Resources Management",
+    //   institution: "Masinde Muliro University",
+    //   description:
+    //     "Developed knowledge in environmental management, natural resource conservation, research, data collection, analysis, and problem-solving. Strengthened analytical, critical-thinking, and decision-making skills through academic research and environmental studies.",
+    //   color: "from-primary to-accent",
+    // },
     {
       year: "2026",
       title: "Data Science and Machine Learning",
