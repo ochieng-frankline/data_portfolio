@@ -9,23 +9,23 @@ const TestimonialsSection = () => {
     {
       name: "Brian Ngugi",
       initials: "BN",
-      role: "Business Owner",
+      role: "Business Owner, Zuri Brands Limited",
       content:
         "Frankline demonstrated a clear understanding of data analysis and business reporting. His ability to organize complex datasets and present findings through clear visualizations made the information easier to interpret and use.",
       rating: 5,
     },
     {
-      name: "Jane Smith",
-      initials: "JS",
-      role: "Project Manager",
+      name: "Sujan Kumar C",
+      initials: "SC",
+      role: "Co-Founder & Program Coordinator, Future Interns",
       content:
-        "Frankline approached the analytical work with attention to detail and a structured problem-solving approach. His work with data preparation, analysis, and dashboard development showed a strong understanding of how data can support informed decisions.",
+        "Frankline demonstrated professionalism, attention to detail, and strong problem-solving skills. He applied learned concepts effectively, embraced feedback, and consistently showed commitment to delivering quality work.",
       rating: 5,
     },
     {
       name: "Baron Otieno",
       initials: "BO",
-      role: "Business Consultant",
+      role: "Business Consultant, Legacy Kenya",
       content:
         "Frankline has a practical approach to solving problems with data. His ability to explore datasets, identify meaningful patterns, and communicate findings through visual reports makes his analytical work valuable.",
       rating: 5,
