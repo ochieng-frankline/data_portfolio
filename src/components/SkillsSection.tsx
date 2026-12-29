@@ -30,7 +30,11 @@ import gitHubIcon from "../assets/icons8-github-48.png";
 import gitLabIcon from "../assets/GitLab.png";
 import vsCodeIcon from "../assets/Visual Studio Code (VS Code).png";
 import jupyterIcon from "../assets/Jupyter.png";
-import seabornIcon from "../assets/icons/seaborn copy.png";
+import seabornIcon from "../assets/seaborn.png";
+import awsIcon from "../assets/AWS.png";
+import pytorchIcon from "../assets/PyTorch.png";
+import plotlyIcon from "../assets/Ploty.png";
+import nltkIcon from "../assets/nltk.png";
 
 type Skill = {
   name: string;
@@ -116,7 +120,7 @@ const SkillsSection = () => {
       name: "Plotly",
       category: "Data Visualization",
       color: "from-purple-500 to-blue-400",
-      Icon: ChartColumn,
+      icon: plotlyIcon,
     },
 
     // Machine Learning
@@ -127,23 +131,23 @@ const SkillsSection = () => {
       icon: scikitIcon,
     },
     {
-      name: "Machine Learning",
+      name: "PyTorch",
       category: "Machine Learning",
       color: "from-emerald-500 to-teal-400",
-      Icon: BrainCircuit,
+      icon: pytorchIcon,
     },
     {
-      name: "Feature Engineering",
+      name: "NLTK",
       category: "Machine Learning",
       color: "from-teal-500 to-cyan-400",
-      Icon: Workflow,
+      icon: nltkIcon,
     },
-    {
-      name: "Model Evaluation",
-      category: "Machine Learning",
-      color: "from-blue-500 to-indigo-400",
-      Icon: BarChart3,
-    },
+    // {
+    //   name: "Model Evaluation",
+    //   category: "Machine Learning",
+    //   color: "from-blue-500 to-indigo-400",
+    //   Icon: BarChart3,
+    // },
 
     // Tools & Development Environments
     {
@@ -173,10 +177,10 @@ const SkillsSection = () => {
 
     // Cloud Platforms
     {
-      name: "Microsoft Azure",
+      name: "AWS",
       category: "Cloud Platforms",
       color: "from-blue-500 to-cyan-400",
-      icon: azureIcon,
+      icon: awsIcon,
     },
 
     // Version Control
