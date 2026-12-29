@@ -154,7 +154,7 @@ export default function Projects() {
                 {/* Project Title and Description */}
                 <CardHeader className="pb-3">
                   <div className="w-12 h-12 rounded-lg bg-blue-500/10 border border-slate-200 dark:border-[#263449] flex items-center justify-center mb-4 group-hover:bg-blue-500/20 transition-colors duration-300">
-                    <Icon className="w-6 h-6 text-blue-600 dark:text-blue-400" />
+                    <Icon className="w-6 h-6 text-blue-600 dark:text-blue-400 group-hover:!text-green-500 transition-colors duration-300" />
                   </div>
 
                   <CardTitle className="text-xl font-semibold leading-snug text-slate-900 dark:text-white">
@@ -207,7 +207,7 @@ export default function Projects() {
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors duration-200"
+                      className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 dark:text-blue-400 px-3 py-2 rounded-lg transition-all duration-300 hover:!bg-green-500 hover:!text-black"
                     >
                       <Github className="w-4 h-4" />
                       View on GitHub
@@ -226,7 +226,7 @@ export default function Projects() {
             href="https://github.com/Oyoo-Frankline"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/90 dark:bg-[#111923] border border-slate-200 dark:border-[#263449] text-slate-900 dark:text-white text-sm font-semibold hover:border-blue-400 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-blue-500/5 transition-all duration-300"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/90 dark:bg-[#111923] border border-slate-200 dark:border-[#263449] text-slate-900 dark:text-white text-sm font-semibold transition-all duration-300 hover:!bg-green-500 hover:!text-black hover:!border-green-500"
           >
             <Github className="w-5 h-5" />
             Explore All Projects

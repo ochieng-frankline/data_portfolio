@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Button } from "./ui/button";
-import { ChevronDown, Mail, FileText } from "lucide-react";
+import { ChevronDown, Mail, FileText, FolderOpen } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
 
 const HeroSection = () => {
@@ -26,6 +26,14 @@ const HeroSection = () => {
 
   const scrollToContact = () => {
     window.location.href = "mailto:oyoofrankline30@gmail.com";
+  };
+
+  const scrollToProjects = () => {
+    const element = document.getElementById("projects");
+
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
   };
 
   const scrollToAbout = () => {
@@ -74,6 +82,19 @@ const HeroSection = () => {
 
         {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+          {/* View Projects */}
+          <Button
+            variant="glass"
+            size="lg"
+            type="button"
+            onClick={scrollToProjects}
+            className="text-sm px-8 hover:bg-green-500 hover:text-white hover:border-green-500 transition-all duration-300"
+          >
+            <FolderOpen className="mr-2" size={16} />
+            View Projects
+          </Button>
+
+          {/* Hire Me */}
           <Button
             variant="hero"
             size="lg"
@@ -84,11 +105,12 @@ const HeroSection = () => {
             Hire Me
           </Button>
 
+          {/* Download Resume */}
           <Button
             variant="glass"
             size="lg"
             type="button"
-            className="text-sm px-8"
+            className="text-sm px-8 hover:bg-green-500 hover:text-white hover:border-green-500 transition-all duration-300"
           >
             <FileText className="mr-2" size={16} />
             Download Resume
